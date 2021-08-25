@@ -1,5 +1,5 @@
 # Uni_V3_流动性提供者的新时代
-![](https://share.weiyun.com/zBNBQ37E)
+
 ## 轻松赚取流动性收益
 
 ## Uni V1 到 V3 的功能
