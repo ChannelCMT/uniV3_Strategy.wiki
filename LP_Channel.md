@@ -5,10 +5,22 @@
 
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/TraditionalMM.png?raw=true)
 
-在传统市场赚取流动性收益属于头部交易所与专业的做市商的业务，这对普通投资者来说并不容易，直到UNISWAP的出现。
+在传统市场赚取流动性收益属于头部交易所与专业的做市商的业务，这对普通投资者来说并不容易，直到Uniswap的出现。
+Uniswap提出了一种通过智能合约实现自动化做市商（Automated Market Maker，AMM）来与用户进行交易的去中心化交易协议，用户资产完全由自己控制，而智能合约中锁定的做市资产也是公开可查，是一种更安全透明的交易方式。
+
+![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/LP.jpg?raw=true)
+
+1. AMM 流动性池：池子中有等价值的Token A和 Token B,Uniswap协议通过流动性池提供点对合约的交易撮合。
+2. 交易者：有买卖需求的交易者支付一定的手续费进行Token A和 Token B的交易互换。
+3. 流动性提供者： 将Token A和 Token B存储到池子中，提供流动性赚取手续费。
 
 ## Uni V1 到 V3 的功能
+![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/uni_V1V2.png?raw=true)
 
+2018年11月2日，Uniswap公开宣布上线并部署到以太坊主网，推出第一个版本Uniswap v1，但这个v1版本只能算是一个新型去中心化交易方式的概念验证，可实用性并不强。
+2020年5月19日，Uniswap v2版本上线，增加了自由组合交易对、价格预言机、闪贷、最优化交易路径等功能，对v1版本进行了全面的技术升级。
+2021年5月5日，Uniswap v3版本上线，提供了集中流动性、多重收费层次、高级价格预言机、流动性预言机等技术升级，核心是提升资本效率。
+接下来会着重在流动性提供者的角度来分析V3的功能。
 
 ## 1. 最大化提高资金的使用效率
 
@@ -34,5 +46,7 @@
 ## 7. 总结
 
 参考资料：
+
 https://zhuanlan.zhihu.com/p/380749685
+
 https://www.zhihu.com/search?type=content&q=%E5%81%9A%E5%B8%82%E5%95%86%E7%AD%96%E7%95%A5
