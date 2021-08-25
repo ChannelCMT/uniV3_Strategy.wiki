@@ -6,10 +6,10 @@
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/TraditionalMM.png?raw=true)
 
 在传统市场赚取流动性收益属于头部交易所与专业的做市商的业务，这对普通投资者来说并不容易，直到Uniswap的出现。
-Uniswap提出了一种通过智能合约实现自动化做市商（Automated Market Maker，AMM）来与用户进行交易的去中心化交易协议，用户资产完全由自己控制，而智能合约中锁定的做市资产也是公开可查，是一种更安全透明的交易方式。
 
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/LP.jpg?raw=true)
 
+Uniswap提出了一种通过智能合约实现自动化做市商（Automated Market Maker，AMM）来与用户进行交易的去中心化交易协议，用户资产完全由自己控制，而智能合约中锁定的做市资产也是公开可查，是一种更安全透明的交易方式。
 1. AMM 流动性池：池子中有等价值的Token A和 Token B,Uniswap协议通过流动性池提供点对合约的交易撮合。
 2. 交易者：有买卖需求的交易者支付一定的手续费进行Token A和 Token B的交易互换。
 3. 流动性提供者： 将Token A和 Token B存储到池子中，提供流动性赚取手续费。
