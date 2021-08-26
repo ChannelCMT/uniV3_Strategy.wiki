@@ -47,11 +47,13 @@ Alice决定在整个价格范围内部署资金(就像她在Uniswap v2中所做�
 ETH目前的价格是1500 DAI
 X = 333.3, Y = 500000
 
-`L = sqrt(X*Y)`
+```
+L = sqrt(X*Y)
 
-`x = L * (p^-0.5 - upper^-0.5)`
+x = L * (p^-0.5 - upper^-0.5)
 
-`y = L * (p^0.5 - lower^0.5)`
+y = L * (p^0.5 - lower^0.5)
+```
 
 
 **1_扩大区间**
@@ -104,13 +106,15 @@ ETH/USDT可以再交易量活跃波动大的时期选择0.3%，反之在波动�
 
 ### **根据前面的例子，Alice 选择的是全范围的池子，无常损失的公式是简单的:**
 
-`divergence_loss = 2 * sqrt(price_ratio) / (1+price_ratio)-1`
+```
+divergence_loss = 2 * sqrt(price_ratio) / (1+price_ratio)-1
 
-`L = sqrt(ETH*Dai)`
+L = sqrt(ETH*Dai)
 
-`ETH = L/sqrt(price)`
+ETH = L/sqrt(price)
 
-`Dai= L*sqrt(price)`
+Dai= L*sqrt(price)
+```
 
 eth_liquidity_pool = 333.3
 
@@ -203,8 +207,6 @@ Bob有100万美金，他的目标是转去流动性收益并且用美金结算�
 L = 56282
 
 -11%
-
-
 
 
 ## 6. 资金安全
