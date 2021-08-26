@@ -85,6 +85,7 @@ y = 43562.36
 
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/allocation.png?raw=true)
 
+图片来源： https://arxiv.org/pdf/2106.12033.pdf
 
 因此如何有效合理地设置区间范围和做多区间组合是新时代流动性提供者的核心技能。
 
