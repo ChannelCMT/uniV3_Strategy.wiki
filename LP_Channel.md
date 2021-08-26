@@ -104,15 +104,14 @@ ETH/USDT可以再交易量活跃波动大的时期选择0.3%，反之在波动�
 
 根据前面的例子，Alice 选择的是全范围的池子，无常损失的公式是简单的:
 
-`
-divergence_loss = 2 * sqrt(price_ratio) / (1+price_ratio)-1
 
-L = sqrt(ETH*Dai)
+`divergence_loss = 2 * sqrt(price_ratio) / (1+price_ratio)-1`
 
-ETH = L/sqrt(price)
+`L = sqrt(ETH*Dai)`
 
-Dai= L*sqrt(price)
-`
+`ETH = L/sqrt(price)`
+
+`Dai= L*sqrt(price)`
 
 eth_liquidity_pool = 333.3
 
