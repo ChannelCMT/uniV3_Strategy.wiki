@@ -127,7 +127,7 @@ HODL = 333.33*1875 + 500000 = 1124993.75
 
 LP = 298.127*1875 + 558989 = 1117977.125
 
-HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio) — 1 = 0.62%
+HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio)-1 = 0.62%
 
 b_0.7x price change results in a 2.0% loss relative to HODL
 
@@ -137,7 +137,7 @@ HODL = 333.33*1050+ 500000 = 849996.5
 
 LP = 398.39*1050+ 418309 = 836618.5
 
-HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio) — 1 = 1.6%
+HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio)-1 = 1.6%
 
 Question：
 2x
