@@ -47,11 +47,11 @@ Alice决定在整个价格范围内部署资金(就像她在Uniswap v2中所做�
 ETH目前的价格是1500 DAI
 X = 333.3, Y = 500000
 
-L = sqrt(X*Y)
+`L = sqrt(X*Y)`
 
-x = L * (p^-0.5 - upper^-0.5)
+`x = L * (p^-0.5 - upper^-0.5)`
 
-y = L * (p^0.5 - lower^0.5)
+`y = L * (p^0.5 - lower^0.5)`
 
 
 **1_扩大区间**
@@ -140,27 +140,44 @@ LP = 384.89*1125 + 433009.197 = 866010.45
 
 HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio)-1 = -1%
 
-## **Bob 在ETH1500的时候只在价格1000到2250的范围内储蓄,他存了91751代和61.17以太币。**
+## **Bob 在ETH1500的时候只在价格1000到2250的范围内储蓄存了91751代和61.17以太币。**
+
 ### **a_1.25x price change results in a ？% loss relative to HODL**
+
 `x1 = L*(p1**-0.5-upper**-0.5)`
+
 `y1 = L*(p1**0.5-lower**0.5)`
+
 `loss = (x1*p1+y1)/(x0*p1+y0)`
+
 p1 = 1875
+
 lower = 1000
+
 upper = 2250
+
 L = 12909.3
+
 x1 = 25.975
+
 y1 = 150761.18
+
 loss = -3.34%
 
 ### **b_0.75x price change results in a ？% loss relative to HODL**
+
 p1 = 1125
+
 lower = 1000
+
 upper = 2250
+
 L = 12909.3
 
 x1 = 112.73
+
 y1 = 24763.18
+
 loss = -5.56%
 
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/impermanentLossV3Chart.png?raw=true)
