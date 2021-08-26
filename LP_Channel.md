@@ -89,14 +89,14 @@ y = 43562.36
 ## 2. 弹性的手续费设置
 0.05%/0.3%/1%
 
-稳定币对波动集中，一般都会选择0.05%
-
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/DAI_USDT.png?raw=true)
 
-ETH/USDT可以再交易量活跃波动大的时期选择0.3%，反之在波动区间很小的时候选择0.05%
+稳定币对波动集中，一般都会选择0.05%
+
 
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/ETH_USDT.png?raw=true)
 
+ETH/USDT可以再交易量活跃波动大的时期选择0.3%，反之在波动区间很小的时候选择0.05%
 ## 3. 建池成本
 主要成本来自2个地方，分别是兑换币和创建撤销池子的Gas费。
 兑换币有两种方式，第一种是在中心化交易所购买后转账到链上，这样的成本是两次链上转账和一次中心化交易，第二种是直接在去中心化交易所上SWAP兑换,中心化交易所挂单手续费在0.075%-0.1%左右，去中心交易所是0.3%左右，而转账费用是固定的，因此如果金额较大建议是在中心化交易所挂单购买后分两次转账比较划算。
@@ -104,6 +104,8 @@ ETH/USDT可以再交易量活跃波动大的时期选择0.3%，反之在波动�
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/spplyL.png?raw=true)
 
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/removeL.png?raw=true)
+
+图片来源： https://crypto.com/defi/dashboard/gas-fees 2021.8.26
 
 至于创建撤销池子的Gas费，这个取决于当前区块的拥堵情况与建池的次数，假设目前Gas费是100USDT，投入资金是10000USDT那成本就是1%，假如投入金额是30000USDT就是0.33%，如果是100000USDT那就是0.1%，因此金额越大，Gas费占比越低，小资金适合以基金的模式来管理；再来是建池撤池提取手续费都需要提交Gas费，因此不适合小资金和高频率挂撤池子。
 
