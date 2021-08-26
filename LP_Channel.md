@@ -82,7 +82,9 @@ y = 43562.36
 
 等待即超出后等待价格回到区间内，这种操作可以避免频繁建池的Gas费，但很难预测价格多久后才会回到区间内，甚至可能再也不会回到区间内。
 重置即根据价格的变动重新构建池子，这种操作可以保证资金可以持续收取费用，但频繁操作会消耗大量的Gas费成本。
+
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/allocation.png?raw=true)
+
 
 因此如何有效合理地设置区间范围和做多区间组合是新时代流动性提供者的核心技能。
 
@@ -195,6 +197,8 @@ y1 = 24763.18
 loss = -5.56%
 
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/impermanentLossV3Chart.png?raw=true)
+
+图片来源：https://arxiv.org/ftp/arxiv/papers/2106/2106.14404.pdf
 
 |% move/range|lower|upper|-25%|initial|25%|
 |---|---|---|---|---|---|
