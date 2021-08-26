@@ -84,9 +84,11 @@ y = 43562.36
 0.05%/0.3%/1%
 
 稳定币对波动集中，一般都会选择0.05%
+
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/DAI_USDT.png?raw=true)
 
 ETH/USDT可以再交易量活跃波动大的时期选择0.3%，反之在波动区间很小的时候选择0.05%
+
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/ETH_USDT.png?raw=true)
 
 ## 3. 建池成本
