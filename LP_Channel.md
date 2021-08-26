@@ -104,7 +104,6 @@ ETH/USDT可以再交易量活跃波动大的时期选择0.3%，反之在波动�
 
 根据前面的例子，Alice 选择的是全范围的池子，无常损失的公式是简单的:
 
-
 `divergence_loss = 2 * sqrt(price_ratio) / (1+price_ratio)-1`
 
 `L = sqrt(ETH*Dai)`
@@ -131,21 +130,19 @@ LP = 298.127*1875 + 558989 = 1117977.125
 
 HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio)-1 = 0.62%
 
-**b_0.7x price change results in a 2.0% loss relative to HODL**
+**b_0.75x price change results in a 2.0% loss relative to HODL**
 
-ETH_Price_Tb = 1500*0.7 = 1050
+ETH_Price_Tb = 1500*0.75 = 1125
 
-HODL = 333.33*1050+ 500000 = 849996.5
+HODL = 333.33*1125 + 500000 = 874996.25
 
-LP = 398.39*1050+ 418309 = 836618.5
+LP = 384.89*1125 + 433009.197 = 866010.45
 
-HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio)-1 = 1.6%
-
-Question：
-2x
-0.5x
+HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio)-1 = 1%
 
 Bob 只在价格1000到2250的范围内储蓄,他存了91751代和61.17以太币。
+
+
 
 
 
