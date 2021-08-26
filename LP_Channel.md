@@ -102,7 +102,7 @@ ETH/USDT可以再交易量活跃波动大的时期选择0.3%，反之在波动�
 ## 4. 无常损失_impermanence
 无常损失是指资金在流动性池中面临的损失。 这种损失通常发生在流动性池中代币的比例变得不平衡时。这种损失通常是通过比较流动性池中代币的价值与简单持有它们的价值来计算的。
 
-## **根据前面的例子，Alice 选择的是全范围的池子，无常损失的公式是简单的:**
+### **根据前面的例子，Alice 选择的是全范围的池子，无常损失的公式是简单的:**
 
 `divergence_loss = 2 * sqrt(price_ratio) / (1+price_ratio)-1`
 
@@ -120,7 +120,7 @@ ETH_Price_t0 = 1500
 
 AliceL = 12909.3
 
-### **a_1.25x price change results in a ？% loss relative to HODL**
+**a_1.25x price change results in a ？% loss relative to HODL**
 
 ETH_Price_Ta = 1500*1.25 = 1875
 
@@ -130,7 +130,7 @@ LP = 298.127*1875 + 558989 = 1117977.125
 
 HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio)-1 = 0.62%
 
-### **b_0.75x price change results in a ？% loss relative to HODL**
+**b_0.75x price change results in a ？% loss relative to HODL**
 
 ETH_Price_Tb = 1500*0.75 = 1125
 
@@ -140,15 +140,15 @@ LP = 384.89*1125 + 433009.197 = 866010.45
 
 HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio)-1 = -1%
 
-## **Bob 在ETH1500的时候只在价格1000到2250的范围内储蓄存了91751代和61.17以太币。**
+### **Bob 在ETH1500的时候只在价格1000到2250的范围内储蓄存了91751代和61.17以太币。**
 
-### **a_1.25x price change results in a ？% loss relative to HODL**
+**a_1.25x price change results in a ？% loss relative to HODL**
 
 `x1 = L*(p1**-0.5-upper**-0.5)`
 
 `y1 = L*(p1**0.5-lower**0.5)`
 
-`loss = (x1*p1+y1)/(x0*p1+y0)`
+`loss = (x1*p1+y1)/(x0*p1+y0)-1`
 
 p1 = 1875
 
