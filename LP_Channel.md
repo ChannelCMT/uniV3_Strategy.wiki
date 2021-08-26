@@ -144,11 +144,13 @@ HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio)-1 = -1%
 
 **a_1.25x price change results in a ？% loss relative to HODL**
 
-```x1 = L*(p1**-0.5-upper**-0.5)
+```
+x1 = L*(p1**-0.5-upper**-0.5)
 
 y1 = L*(p1**0.5-lower**0.5)
 
-loss = (x1*p1+y1)/(x0*p1+y0)-1```
+loss = (x1*p1+y1)/(x0*p1+y0)-1
+```
 
 p1 = 1875
 
