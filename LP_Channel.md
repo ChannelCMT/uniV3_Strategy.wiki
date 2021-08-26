@@ -121,8 +121,7 @@ ETH_Price_t0 = 1500
 
 AliceL = 12909.3
 
-Or to put it another way:
-a_1.25x price change results in a 0.6% loss relative to HODL
+**a_1.25x price change results in a 0.6% loss relative to HODL**
 
 ETH_Price_Ta = 1500*1.25 = 1875
 
@@ -132,7 +131,7 @@ LP = 298.127*1875 + 558989 = 1117977.125
 
 HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio)-1 = 0.62%
 
-b_0.7x price change results in a 2.0% loss relative to HODL
+**b_0.7x price change results in a 2.0% loss relative to HODL**
 
 ETH_Price_Tb = 1500*0.7 = 1050
 
