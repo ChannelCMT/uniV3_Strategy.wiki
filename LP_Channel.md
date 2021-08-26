@@ -101,7 +101,8 @@ ETH/USDT可以再交易量活跃波动大的时期选择0.3%，反之在波动�
 无常损失是指资金在流动性池中面临的损失。 这种损失通常发生在流动性池中代币的比例变得不平衡时。这种损失通常是通过比较流动性池中代币的价值与简单持有它们的价值来计算的。
 
 根据前面的例子，Alice 选择的是全范围的池子，无常损失的公式是简单的:
-'''
+
+`
 divergence_loss = 2 * sqrt(price_ratio) / (1+price_ratio)-1
 
 L = sqrt(ETH*Dai)
@@ -109,7 +110,7 @@ L = sqrt(ETH*Dai)
 ETH = L/sqrt(price)
 
 Dai= L*sqrt(price)
-'''
+`
 
 eth_liquidity_pool = 333.3
 
