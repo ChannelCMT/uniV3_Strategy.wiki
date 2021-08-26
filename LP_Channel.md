@@ -97,8 +97,51 @@ ETH/USDT可以再交易量活跃波动大的时期选择0.3%，反之在波动�
 
 至于创建池子的Gas费，这个取决于当前区块的拥堵情况与建池的次数，假设目前Gas费是100USDT，投入资金是10000USDT那成本就是1%，假如投入金额是30000USDT就是0.33%，如果是100000USDT那就是0.1%，因此金额越大，Gas费占比越低，小资金适合以基金的模式来管理；再来是建池撤池提取手续费都需要提交Gas费，因此不适合小资金和高频率挂撤池子。
 
-## 4. 无常损失
-Alice 选择的是全范围的
+## 4. 无常损失_impermanence
+无常损失是指资金在流动性池中面临的损失。 这种损失通常发生在流动性池中代币的比例变得不平衡时。这种损失通常是通过比较流动性池中代币的价值与简单持有它们的价值来计算的。
+
+根据前面的例子，Alice 选择的是全范围的池子，无常损失的公式是简单的:
+
+divergence_loss = 2 * sqrt(price_ratio) / (1+price_ratio) — 1
+
+L = sqrt(ETH*Dai)
+
+ETH = L/sqrt(price)
+
+Dai= L*sqrt(price)
+
+eth_liquidity_pool = 333.3
+
+dai_liquidity_pool = 500000
+
+ETH_Price_t0 = 1500
+
+AliceL = 12909.3
+
+Or to put it another way:
+a_1.25x price change results in a 0.6% loss relative to HODL
+
+ETH_Price_Ta = 1500*1.25 = 1875
+
+HODL = 333.33*1875 + 500000 = 1124993.75
+
+LP = 298.127*1875 + 558989 = 1117977.125
+
+HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio) — 1 = 6.2%
+
+b_0.7x price change results in a 2.0% loss relative to HODL
+
+ETH_Price_Tb = 1500*0.7 = 1050
+
+HODL = 333.33*1050+ 500000 = 849996.5
+
+LP = 398.39*1050+ 418309 = 836618.5
+
+HODL/LP-1 = 2 * sqrt(price_ratio) / (1+price_ratio) — 1 = 1.6%
+
+Question：
+2x
+0.5x
 
 
 ## 5. 对冲方案
