@@ -55,7 +55,7 @@ UNI_V3的上下100%与上下50%的相对收益曲线,由图可见，上下50%在
 
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/ETHUSDT.png?raw=true)
 
-有图可见，ETH的价格在7.26突破55入均线，价格为2230左右，此时建立UNI_V3的池子，途中有两次超池(Out of Range)和再平衡(Rebalance)。
+有图可见，ETH的价格在7.26突破55入均线，价格为2135左右，此时建立UNI_V3的池子，途中有两次超池(Out of Range)和再平衡(Rebalance)。
 
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/t1Chart.png?raw=true)
 
