@@ -82,6 +82,7 @@ UNI_V3的上下100%与上下50%的相对收益曲线,由图可见，上下50%在
 择时建池： 上升趋势中建池，并在确认下跌趋势时撤池持有USDT等，如上方ChiStrategy的案例。
 
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/CoveredCalls.png?raw=true)
+
 `图片来源:https://tokeninsight.com/zh/blogs/10777`
 
 其中， S 为现价，K 为价格范围上限，Mining Profit 为流动性提供总收益。
