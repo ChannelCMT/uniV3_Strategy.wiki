@@ -53,12 +53,15 @@ UNI_V3的上下100%与上下50%的相对收益曲线,由图可见，上下50%在
 ## **ChiStrategy**
 美金投资者在6月1日投资了ChiStrategy,假设策略是设置价格在55日均线下就兑换成美金不建池，55日均线上就买入一半ETH，建池下边界20%，上边界25%。
 
+![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/ETHUSDT.png?raw=true)
 
-**相对上下边界100%的收益率**
+有图可见，ETH的价格在7.26突破55入均线，价格为2230左右，此时建立UNI_V3的池子。
 
-**绝对初始投资金额的收益率**
+**相对上下边界100%的收益率与绝对收益率**
 
+![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/TimingStrategy.png?raw=true)
 
+相对收益为10%，绝对收益为15.8%，最大回撤是5%
 
 **基于美金本位的基本主动型策略：**
 
