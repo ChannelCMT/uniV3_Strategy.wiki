@@ -37,7 +37,6 @@
 ## 根据统计描述做的波动率建池策略
 
 **策略原则**
-
 ![](https://github.com/PXY11/UniST/raw/main/pic/usdceth/CloseVOL.png)
 
 ![](https://github.com/PXY11/UniST/raw/main/pic/usdceth/CloseVOL.png)
