@@ -38,7 +38,9 @@
 
 **策略原则**
 
-![](https://github.com/PXY11/work_pxy/blob/main/strategy/pic/close%20and%20vol.png)
+![](https://github.com/PXY11/UniST/raw/main/pic/usdceth/CloseVOL.png)
+
+![](https://github.com/PXY11/UniST/raw/main/pic/usdceth/CloseVOL.png)
 
 1. 价格在均线上方，且在波动率小于0.075(均值加两倍标准差)，建立池子，边界为价格加减上下两倍标准差（2*0.02**30）的边界，反之，其中一个条件不满足即撤池并100%持有美金。
 2. 价格在均线下方, 且在波动率小于0.038(分位数50)，建立池子，边界为价格加减上下两倍标准差（2*0.0253）的边界，反之，其中一个条件不满足即撤池并100%持有美金。
