@@ -5,7 +5,10 @@
 Check account status
 
 
-`{
+`
+{
     "account": "2",
+
     "type": "status",
-}`
+}
+`
