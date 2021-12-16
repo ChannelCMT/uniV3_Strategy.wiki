@@ -1,21 +1,21 @@
-Chi Strategy Report 2021.12.17
+## Chi Strategy Report 2021.12.17
 
 1. Absolute Gains
 
 2. Relative Gains
 
 
-Impermanent Loss
+### Impermanent Loss
 1. Volatility
 2. Gas Fee
 3. Spread
 
-Impermanent Loss of USDT Standard
+### Impermanent Loss of USDT Standard
 1. Down Trend Risk
 
-Decentralized Derivatives
+### Decentralized Derivatives
 
-Environment Indicators
+### Environment Indicators
 1. USDC/ETH Chain Transaction Data(Volume, TVL, Fee)
 2. Trend Analysis(MA, Breadth)
 3. Volatility Status
@@ -23,12 +23,12 @@ Environment Indicators
 5. Volume Profile
 6. Open Interest
 
-USDT Standard Pool Percentage:
+### USDT Standard Pool Percentage:
 1. USDC/ETH
 2. WBTC/ETH
 3. USDC/USDT
 
-An appropriate time to provide liquidity
+### An appropriate time to provide liquidity
 1. After The Market Crash
 2. Trend start to rise
 4. The Convergence of Volatility 
