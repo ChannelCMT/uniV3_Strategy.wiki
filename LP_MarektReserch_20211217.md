@@ -7,12 +7,16 @@
 
 ### Impermanent Loss
 1. Volatility
-来自波动率的无常损失在双币的基准下，无伦涨跌都会有
+来自波动率的无常损失在双币的基准下，无伦涨跌都会有带来无常损失。
+![](https://github.com/ChannelCMT/uniV3_Strategy/raw/main/impermanentLossV3Chart.png?raw=true)
 2. Gas Fee
+
 3. Spread
 
 ### Impermanent Loss of USDT Standard
 1. Down Trend Risk
+2. 
+
 
 ### Decentralized Derivatives
 
