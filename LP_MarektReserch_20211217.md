@@ -7,6 +7,7 @@
 
 ### Impermanent Loss
 1. Volatility
+来自波动率的无常损失在双币的基准下，无伦涨跌都会有
 2. Gas Fee
 3. Spread
 
