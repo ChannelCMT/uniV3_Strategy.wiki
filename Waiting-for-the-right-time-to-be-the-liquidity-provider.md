@@ -1,5 +1,4 @@
-## Chi Strategy Report 2021.12.17
-
+## Chi Strategy LP_MarektResearch_(2021.12.17)
 1. Absolute Gains
 
 2. Relative Gains
