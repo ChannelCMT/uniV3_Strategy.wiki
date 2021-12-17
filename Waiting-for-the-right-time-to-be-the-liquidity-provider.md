@@ -1,20 +1,16 @@
 ## Chi Strategy LP_MarektResearch_(2021.12.17)
-1. Absolute Gains
-
-2. Relative Gains
-
-
-### Impermanent Loss
-1. Volatility
-来自波动率的无常损失在双币的基准下，无伦涨跌都会有带来无常损失。
-![](https://github.com/ChannelCMT/uniV3_Strategy/raw/main/impermanentLossV3Chart.png?raw=true)
-2. Gas Fee
-
-3. Spread
+1. Absolute Gains: 0%
+2. Relative Gains： +0.05%
+https://github.com/ChannelCMT/uniV3_Strategy/blob/main/excess_return_3000.png?raw=true
 
 ### Impermanent Loss of USDT Standard
 1. Down Trend Risk
-2. 
+在下跌趋势中会空仓规避下跌带来的美金损失，下一阶段会使用链上杠杆衍生品对冲，确保在下跌中也能收取UNI_V3交易手续费。
+2. Volatility
+目前在下跌趋势中，波动率在阶段性放大，需要等待波动收敛后或趋势恢复上升后再建池。
+3. Gas Fee
+ETH在12.3-12.10价格较其他币强势，多次触发建池信号，Gas Fee会根据建池的次数收取固定的费用。
+4. Spread
 
 
 ### Decentralized Derivatives
