@@ -14,7 +14,7 @@
 ### 2. 趋势分析_Trend Analysis(MA, Breadth)
 上升趋势为价格在50日均线上方，反正为下降趋势。而Breadth指标为统计目前UNI链上交易较为活跃的币(ETH, BTC, UNI, LINK, MATIC, AXS)在50日均线上方的比例，指标值越接近1代表趋势越强，反之越接近-1代表整体市场越弱。
 
-![过去一个月的走势图](![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/Candle_MA50_Breadth_Vol_Month.png?raw=true))
+![过去一个月的走势图](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/Candle_MA50_Breadth_Vol_Month.png?raw=true)
 过去一个月有多次上下穿均线的信号，目前行情属于较弱的下降趋势中。
 
 ### 3. Volatility Status
