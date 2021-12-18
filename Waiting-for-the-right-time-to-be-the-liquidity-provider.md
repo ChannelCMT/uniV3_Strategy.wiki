@@ -20,7 +20,7 @@
 ### 3. Volatility Status
 
 ![过去一周的走势图](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/Candle_MA50_Breadth_Vol_Week.png?raw=true)
-过去一周的市场波动率处于中等较大的位置，而过去从6月后波动率已经接近半年没有持续放大，接下来时间需要继续观察波动率是否会持续放大。
+过去一周的市场波动率处于中等较大的位置，而今年从6月后波动率已经接近半年没有持续放大，接下来时间需要继续观察波动率是否会持续放大。
 
 ### 4. Correlation Status
 
