@@ -13,18 +13,22 @@
 
 ### 2. 趋势分析_Trend Analysis(MA, Breadth)
 上升趋势为价格在50日均线上方，反正为下降趋势。而Breadth指标为统计目前UNI链上交易较为活跃的币(ETH, BTC, UNI, LINK, MATIC, AXS)在50日均线上方的比例，指标值越接近1代表趋势越强，反之越接近-1代表整体市场越弱。
+
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/Candle_MA50_Breadth_Vol_Month.png?raw=true)
 过去一个月有多次上下穿均线的信号，目前行情属于蒋若的下降趋势中。
 
 ### 3. Volatility Status
+
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/Candle_MA50_Breadth_Vol_Week.png?raw=true)
 过去一周的市场波动率处于中等较大的位置，而过去从6月后波动率已经接近半年没有持续放大，接下来时间需要继续观察波动率是否会持续放大。
 
 ### 4. Correlation Status
+
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/corr.png?raw=true)
 市场币兑间的相关性代表目前投资者投机客与散户的行为是否具有一致性，而往往在大波动与大行情前相关性会极高，有图可见，ETH与BTC在过去一周的相关性极高，而ETH对其他几个币的平均相关性也偏高，目前适合谨慎观望。
 
 ### 5. Volume Profile
+
 ![](https://github.com/ChannelCMT/uniV3_Strategy/blob/main/TickVolume.png?raw=true)
 根据过去的成交量分布可见，过去一周交易量最大的价格区间为4025-4075，第二大的区间为3800-3850，如果价格突破在3800-3850以下，行情有可能进一步下跌，然而如果行情能站稳在4075以上就可以根据信号准备建池，提供流动性。
 
